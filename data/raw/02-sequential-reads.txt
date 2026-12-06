@@ -1,0 +1,33 @@
+Reading 16 bytes:
+Received: 0 bytes
+Reading 16 bytes:
+Received: 0 bytes
+Reading 16 bytes:
+Received: 16 bytes
+8A 28 F5 00 00 00 00 00 00 00 00 01 01 11 01 01
+Reading 16 bytes:
+Received: 16 bytes
+01 01 00 00 00 00 03 00 00 00 00 00 00 00 08 0C
+Reading 16 bytes:
+Received: 16 bytes
+01 00 00 00 00 00 00 00 0F 04 00 00 00 00 A9 00
+Reading 16 bytes:
+Received: 16 bytes
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+
+# no cables
+Reading 16 bytes:
+Received: 16 bytes
+00 00 00 00 00 00 00 00 00 00 00 00 00 00 00 00
+# HDMI
+Reading 16 bytes:
+Received: 16 bytes
+00 00 02 20 0F 10 40 04 15 04 00 04 2F 00 00 28
+# HDMI + VGA
+Reading 16 bytes:
+Received: 16 bytes
+15 04 0A 00 03 0B 00 00 15 04 0B 13 0A 0C 05 0B
+# without HDMI
+Reading 16 bytes:
+Received: 16 bytes
+00 00 00 01 0A 00 00 00 00 00 00 00 00 00 00 00

@@ -1,0 +1,10 @@
+SCL: 127 | SDA: 287 | Levels: 0 0
+SCL: 0 | SDA: 0 | Levels: 0 0
+SCL: 26 | SDA: 67 | Levels: 1 1
+SCL: 0 | SDA: 0 | Levels: 1 1
+SCL: 0 | SDA: 0 | Levels: 1 1
+SCL: 0 | SDA: 0 | Levels: 1 1
+
+FOUND: 0x49
+Devices found: 1
+Scan completed

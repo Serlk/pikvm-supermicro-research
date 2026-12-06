@@ -1,0 +1,27 @@
+Changed: 0 / 240
+=== END ===
+
+=== REGISTER DIFF ===
+Changed: 0 / 240
+=== END ===
+
+=== REGISTER DIFF ===
+Changed: 0 / 240
+=== END ===
+
+=== REGISTER DIFF ===
+Changed: 0 / 240
+=== END ===
+
+=== REGISTER DIFF ===
+Changed: 0 / 240
+=== END ===
+
+TX ERROR at 00: 2
+INITIAL SIGNATURE FAILED
+COMPARE INVALID
+
+# MCUSEL wire detached
+I2C 0x49: ERROR (status 2)
+SDA=1 SCL=1
+# User confirmed: работает (stock video restored).
